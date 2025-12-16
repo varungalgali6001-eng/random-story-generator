@@ -1,0 +1,32 @@
+{
+  "fantasy": {
+    "settings": ["enchanted forest", "mystic canyon", "ancient castle"],
+    "conflicts": ["a dragon appeared", "a spell went wrong"],
+    "twists": ["the dragon was friendly", "the villain was a friend"],
+    "resolutions": ["peace returned", "the magic was restored"]
+  },
+  "horror": {
+    "settings": ["abandoned hospital", "dark cemetery", "old mansion"],
+    "conflicts": ["a shadow started moving", "a strange noise echoed"],
+    "twists": ["it was all a hallucination", "the house was alive"],
+    "resolutions": ["they barely escaped", "no one believed their story"]
+  },
+  "sci-fi": {
+    "settings": ["distant planet", "space station", "futuristic city"],
+    "conflicts": ["an alien invasion began", "the AI turned hostile"],
+    "twists": ["the aliens wanted peace", "the AI was protecting them"],
+    "resolutions": ["a new alliance was formed", "humanity learned a lesson"]
+  },
+  "comedy": {
+    "settings": ["crowded mall", "school classroom", "family dinner"],
+    "conflicts": ["someone slipped on a banana peel", "the mic stopped working"],
+    "twists": ["it was a prank", "everyone was in on the joke"],
+    "resolutions": ["everyone ended up laughing", "they went viral online"]
+  },
+  "adventure": {
+    "settings": ["dense jungle", "desert island", "snowy mountain"],
+    "conflicts": ["they got lost", "a storm suddenly hit"],
+    "twists": ["the map was upside down", "the treasure was friendship"],
+    "resolutions": ["they found their way home", "they started a new journey"]
+  }
+}
